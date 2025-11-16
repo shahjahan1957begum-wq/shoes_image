@@ -1,0 +1,41 @@
+.box{
+    background-color: rgb(175, 170, 170);  
+  width: 400px;
+  height: 420px;
+  padding: 10px;
+  border: 15px solid transparent;
+  border-image: url(./border-image.png) 20 round;
+}
+
+.image-box {
+    text-align: center;
+
+}
+
+#name{
+    font-weight: 900;
+    font-size:xx-large;
+    text-align: center;
+}
+.one{
+   font-family: serif;
+    height:70px;
+    overflow-y: scroll;
+    display: block;
+   margin-left: 15px;
+   margin-right:15px;
+}
+img{
+    
+    width:370px;
+    margin:6px;
+}
+span{
+    text-align: center;
+    font-size: medium;
+    
+}
+
+.price {
+    margin-left: 20px;
+}
